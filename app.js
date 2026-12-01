@@ -1,2 +1,1 @@
-console.log('Hola Git');
-console.log('Version 2');
+console.log('Cambio en main');
